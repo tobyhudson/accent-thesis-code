@@ -1,6 +1,6 @@
-# Code and Analysis Scripts for "Prominence and Accentuation in Indo-European" (DPhil Thesis)
+# Code and Analysis Scripts for "The Sound of the Indo-European Word Accent: Mechanisms of Change" (DPhil Thesis)
 
-This repository contains the computational analysis code supporting the doctoral thesis on Indo-European accentuation by T. H. Hudson (University of Oxford, 2026).
+This repository contains the computational analysis code supporting the doctoral thesis on Indo-European accentuation by T. Hudson (University of Oxford, 2026).
 
 ## Repository Structure
 
@@ -40,7 +40,7 @@ Core packages:
 
 ### Chapter 3: Trisyllables Analysis
 
-Fits a coupled network model to prosodic data from 3-syllable words (Czech/Polish).
+Fits a network model to prosodic data from 3-syllable words (Czech/Polish).
 
 ```bash
 cd ch3_trisyllables
@@ -140,11 +140,10 @@ The OT ranking search samples 25 permutations per constraint subset. Increase sa
 If you use this code, please cite:
 
 ```
-Hudson, T. H. (2026). Prominence and Accentuation in Indo-European: 
-A Phonetic and Typological Perspective. DPhil thesis, University of Oxford.
+Hudson, T. (2026). The Sound of the Indo-European Word Accent: Mechanisms of Change. DPhil thesis, University of Oxford.
 ```
 
-Code archive DOI: `10.5281/zenodo.[XXXXX]` *(to be added upon deposit)*
+Code archive DOI: `10.5281/zenodo.19769984`
 
 ## License
 
@@ -158,7 +157,8 @@ toby.hudson@ling-phil.ox.ac.uk
 
 ## Acknowledgments
 
-Ch3 analyses developed with input from John Coleman.  
+Analyses developed with input from John Coleman.
+
 Ch4 ABM architecture benefited from discussions with Dragos Gorduza, Botos Csaba, and Jishnu Mukhoti.  
 Computational resources for Ch4 provided by Hossein Rafipoor (laboratory cluster scheduling).
 
